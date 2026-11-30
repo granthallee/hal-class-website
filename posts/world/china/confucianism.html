@@ -11,6 +11,46 @@
     <link rel="stylesheet" type="text/css" href="../css/blog.css">
     <script data-goatcounter="https://pastbeforeus.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+    <style>
+        /* Container for the whole bar */
+        .gradient-bar-container {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            margin-top: 2rem;
+            padding-bottom: 2rem;
+        }
+
+        /* Text labels */
+        .gradient-label {
+            font-size: 1.5rem;
+            font-weight: normal;
+            color: #4a4a4a; /* Bulma text color */
+            white-space: nowrap;
+        }
+
+        /* The gradient bar itself */
+        .gradient-track {
+            flex-grow: 1;
+            height: 2rem; /* Thickness of the bar */
+            margin: 0 1rem;
+            background: linear-gradient(to right, #e74c3c 0%, #d35400 30%, #eeb51a 70%, #7cb342 100%);
+            position: relative;
+            /* Create the arrow shape on the right */
+            clip-path: polygon(0 10%, 95% 10%, 100% 50%, 95% 90%, 0 90%);
+        }
+
+        /* The yellow diamonds */
+        .diamond-marker {
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%) rotate(45deg);
+            width: 1rem;
+            height: 1rem;
+            background-color: #f1c40f; /* Yellow */
+            border: 1px solid #c39c00;
+        }
+    </style>
 </head>
 
 <body>
